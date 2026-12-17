@@ -25,12 +25,12 @@ public class UserServiceImpl implements UserService {
     public UserResponse createUser(UserRequest userRequest) {
         User user = new User();
         user.setFullName(userRequest.fullName());
-        user.setEmail(userRequest.email (http://userrequest.email/)());
+        user.setEmail(userRequest.email());
         user.setPassword(userRequest.password());
         user.setPhoneNumber(userRequest.phoneNumber());
-        user.setCreatedAt(LocalDateTime.now (http://localdatetime.now/)());
+        user.setCreatedAt(LocalDateTime.now());
 
-        return UserResponse.fromUserEntity(userRepository.save (http://userrepository.save/)(user));
+        return UserResponse.fromUserEntity(userRepository.save(user));
     }
 
     @Override
@@ -50,11 +50,11 @@ public class UserServiceImpl implements UserService {
     public UserResponse updateUser(Long id, UserRequest userRequest) {
         User existingUser = findUserById(id);
         existingUser.setFullName(userRequest.fullName());
-        existingUser.setEmail(userRequest.email (http://userrequest.email/)());
+        existingUser.setEmail(userRequest.email());
         existingUser.setPassword(userRequest.password());
         existingUser.setPhoneNumber(userRequest.phoneNumber());
 
-        return UserResponse.fromUserEntity(userRepository.save (http://userrepository.save/)(existingUser));
+        return UserResponse.fromUserEntity(userRepository.save(existingUser));
     }
 
     @Override

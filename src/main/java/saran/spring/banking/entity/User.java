@@ -30,7 +30,7 @@ public class User {
     }
 
     public void setId(Long id) {
-        this.id (http://this.id/) = id;
+        this.id = id;
     }
 
     public String getFullName() {
@@ -46,7 +46,7 @@ public class User {
     }
 
     public void setEmail(String email) {
-        this.email (http://this.email/) = email;
+        this.email = email;
     }
 
     public String getPassword() {
